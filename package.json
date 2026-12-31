@@ -1,0 +1,13 @@
+{
+  "name": "return-desk",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node desk.cjs",
+    "test": "node desk.cjs --test",
+    "test:browser": "node verify.cjs"
+  }
+}
